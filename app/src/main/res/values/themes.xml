@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <resources xmlns:tools="http://schemas.android.com/tools">
+        <!-- App Theme -->
+        <style name="Theme.Finals" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+            <!-- Customize your theme colors -->
+            <item name="colorPrimary">@color/primaryColor</item>
+            <item name="colorOnPrimary">@color/onPrimaryColor</item>
+            <item name="colorSecondary">@color/secondaryColor</item>
+            <item name="colorOnSecondary">@color/onSecondaryColor</item>
+            <item name="android:statusBarColor">@color/primaryDarkColor</item>
+            <item name="android:windowBackground">@color/backgroundColor</item>
+        </style>
+
+    </resources>
